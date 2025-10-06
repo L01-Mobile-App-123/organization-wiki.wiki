@@ -27,6 +27,4 @@
 ---
 
 ## 🧱 Business Model Canvas (Visual)
-
-```markdown
-![Business Canvas](https://raw.githubusercontent.com/<username>/<repo>/main/docs/business-canvas.png)
+![Business Canvas](https://raw.githubusercontent.com/L01-Mobile-App-123/organization-wiki/refs/heads/main/docs/Business%20Model%20Canvas.jpg)
