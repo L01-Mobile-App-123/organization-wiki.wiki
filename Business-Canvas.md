@@ -28,3 +28,6 @@
 
 ## 🧱 Business Model Canvas (Visual)
 ![Business Canvas](https://raw.githubusercontent.com/L01-Mobile-App-123/organization-wiki/refs/heads/main/docs/Business%20Model%20Canvas.jpg)
+
+---
+📎 [Xem thêm: MVP Features](./MVP-Features)
