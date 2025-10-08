@@ -1,10 +1,10 @@
 # 👥 User Flows
 
-![MVP1](https://drive.google.com/file/d/1kV2KcxCtiya-rl20oPJB2h5Zi4HoQiab/view?usp=sharing)
+
+![MVP1](https://drive.google.com/uc?id=1kV2KcxCtiya-rl20oPJB2h5Zi4HoQiab)  
 
 ## MVP 1: Đăng tin nhanh
 
-**Mục tiêu:** Người dùng mới đăng bài nhanh chống.
 
 ### 1. Bắt đầu
 Người dùng khởi tạo luồng đăng tin (nhấn nút “Đăng” hoặc vào màn hình chức năng đăng bài).
@@ -58,9 +58,11 @@ Khi có lỗi hoặc người dùng tắt/ngắt giữa chừng, hệ thống n�
 Bản nháp sẽ xuất hiện trong mục “Bản nháp” để người dùng mở lại và hoàn thiện.
 ### 15. Kết thúc
 * Nếu đăng thành công: luồng kết thúc, người dùng có thể xem bài vừa đăng.
-* Nếu lưu bản nháp: luồng tạm kết thúc — người dùng có thể tiếp tục hoàn thiện sau.
+* Nếu lưu bản nháp: luồng tạm kết thúc — người dùng có thể tiếp tục hoàn thiện sau. |
 
-![MVP 2](https://drive.google.com/file/d/1pmcskLPtwIiazDB5VP11sAH8V6TcZ2kP/view?usp=sharing)
+
+
+![MVP 2](https://drive.google.com/uc?id=1pmcskLPtwIiazDB5VP11sAH8V6TcZ2kP)
 
 ## MVP 2: Tìm kiếm
 ### 1. Bắt đầu
@@ -122,7 +124,7 @@ Luồng tìm kiếm kết thúc khi:
 * Người dùng xem chi tiết bài đăng.
 * Hoặc bật thông báo để chờ kết quả phù hợp trong tương lai.
 
-![MVP 3](https://drive.google.com/file/d/1LoyJT0GpAy9eQezJV9xmmEtrYwiuVedA/view?usp=sharing)
+![MVP 3](https://drive.google.com/uc?id=1LoyJT0GpAy9eQezJV9xmmEtrYwiuVedA)
 
 ## MVP 3: Chat và sau giao dịch
 ### 1. Bắt đầu
@@ -158,7 +160,7 @@ Cuộc trò chuyện được lưu trong hệ thống để tiện theo dõi ho�
 ### 15. Kết thúc
 Quy trình giao tiếp và giao dịch kết thúc.
 
-![MVP 4](https://drive.google.com/file/d/1LlPmpER2LCFuJ1mB-lzHU5NVLAyBRWOW/view?usp=sharing)
+![MVP 4](https://drive.google.com/uc?id=1LlPmpER2LCFuJ1mB-lzHU5NVLAyBRWOW)
 
 ## MVP 4: Thông báo danh mục quan trọng
 ### 1. Bắt đầu
