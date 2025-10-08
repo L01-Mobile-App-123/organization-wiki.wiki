@@ -1,6 +1,6 @@
 # 🏠 Project Wiki
 
-Chào mừng bạn đến với wiki của **<Tên Dự Án>**!  
+Chào mừng bạn đến với wiki của **ShareIn**!  
 Trang này cung cấp tài liệu chi tiết về mục tiêu, nghiên cứu, thiết kế và kế hoạch phát triển.
 
 ---
@@ -14,4 +14,4 @@ Trang này cung cấp tài liệu chi tiết về mục tiêu, nghiên cứu, th
 
 ---
 
-✍️ *Được duy trì bởi nhóm phát triển <Tên Nhóm> – <Ngày cập nhật>*
+✍️ *Được duy trì bởi nhóm phát triển L01_MobileApp – 10/2025*
